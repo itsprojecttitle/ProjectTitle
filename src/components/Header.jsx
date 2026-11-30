@@ -84,6 +84,7 @@ const Header = ({
             { label: "Gallery", href: "/Gallery.html" },
             { label: "Media", href: "/media.html" },
             { label: "CYPHER", href: "/Project-Britania.html" },
+            { label: "Mockumentary", href: "/Mockumentary.html" },
             { label: "News", href: "/#news" },
             { label: "Contact us", href: "/Contact.html" },
             { label: "FAQs", href: "/#faq" },
@@ -206,6 +207,16 @@ const Header = ({
                     >
                         CYPHER
                     </a>
+                    <a
+                        className="header-links header-britania-link header-mockumentary-link"
+                        href="/Mockumentary.html"
+                        onClick={() => {
+                            peekHeader();
+                            triggerHeaderHide();
+                        }}
+                    >
+                        MOCKUMENTARY
+                    </a>
                 </nav>
             </div>
             <div className="header-cta-row max-lg:tw-hidden desktop-only">
@@ -255,6 +266,14 @@ const Header = ({
                 ) : null}
             </div>
             <div className="tw-flex tw-items-center tw-gap-4 lg:tw-hidden mobile-only">
+                <nav className="mobile-feature-links" aria-label="Featured projects">
+                    <a className="header-links header-britania-link" href="/Project-Britania.html">
+                        CYPHER
+                    </a>
+                    <a className="header-links header-britania-link header-mockumentary-link" href="/Mockumentary.html">
+                        MOCKUMENTARY
+                    </a>
+                </nav>
                 {showBookNow ? (
                     <div className="header-cta-stack">
                         <a

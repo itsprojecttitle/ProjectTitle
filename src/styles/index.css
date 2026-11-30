@@ -4897,6 +4897,47 @@ body.britania-body{
   color: #050505 !important;
 }
 
+.header-mockumentary-link{
+  white-space: nowrap;
+}
+
+.mobile-feature-links{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (max-width: 1024px){
+  .mobile-feature-links .header-links{
+    padding: 6px 8px;
+    font-size: 0.68rem;
+  }
+
+  .mobile-only{
+    gap: 8px !important;
+  }
+
+  .mobile-only .header-cta{
+    min-width: 0;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .ember-burger-menu .bm-menu-item--featured{
+    width: fit-content;
+    padding: 7px 12px;
+    border: 1px solid #e62b2b;
+    background: #e62b2b;
+    color: #fff;
+  }
+
+  .ember-burger-menu .bm-menu-item--featured:hover{
+    border-color: #fff;
+    background: #fff;
+    color: #050505;
+  }
+}
+
 .britania-gate{
   --britania-red: #e62b2b;
   --britania-blue: #315cff;

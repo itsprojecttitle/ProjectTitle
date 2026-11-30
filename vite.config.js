@@ -13,6 +13,7 @@ export default defineConfig({
         rollupOptions: {
             input: {
                 main: "index.html",
+                mockumentary: "Mockumentary.html",
                 galleryDemo: "GalleryDemo.html",
                 fullPortfolio: "Gallery.html",
                 galleryBritishUndergroundCypher2026: "Gallery-British-Underground-Cypher-2026.html",

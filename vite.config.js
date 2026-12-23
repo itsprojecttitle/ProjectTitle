@@ -13,6 +13,7 @@ export default defineConfig({
         rollupOptions: {
             input: {
                 main: "index.html",
+                portfolio: "portfolio.html",
 
                 galleryDemo: "GalleryDemo.html",
                 fullPortfolio: "Gallery.html",

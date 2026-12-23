@@ -28,6 +28,7 @@ const BookingServices = () => {
                 <h2 className="reveal-up">Services</h2>
                 <span></span>
             </div>
+            <p style={{textAlign:"center",margin:"1rem auto"}}><a href="/music-video-enquiry.html" style={{display:"inline-block",padding:"12px 20px",background:"#e31b23",color:"white",fontWeight:800}}>Music Video Enquiry →</a></p>
             <div className="booking-services-grid">
                 {serviceItems.map((item) => {
                     const isDisabled = Boolean(item.disabled);

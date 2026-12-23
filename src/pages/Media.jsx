@@ -126,7 +126,7 @@ const Media = () => {
         <section className="media-page-section">
             <div className="media-page-inner">
                 <header className="media-page-header back-anchor">
-                    <a className="service-detail-back" href="/#hero">
+                    <a className="service-detail-back" href="/">
                         ← &nbsp;Back
                     </a>
                     <h3 className="media-page-title reveal-up">Media</h3>

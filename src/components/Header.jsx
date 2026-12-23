@@ -83,7 +83,7 @@ const Header = ({
             { label: "Portfolio", href: "/#portfolio" },
             { label: "Gallery", href: "/Gallery.html" },
             { label: "Media", href: "/media.html" },
-
+            { label: "CYPHER", href: "/Project-Britania.html" },
 
             { label: "News", href: "/#news" },
             { label: "Contact us", href: "/Contact.html" },
@@ -197,7 +197,16 @@ const Header = ({
                     >
                         Contact us
                     </a>
-
+                    <a
+                        className="header-links header-britania-link"
+                        href="/Project-Britania.html"
+                        onClick={() => {
+                            peekHeader();
+                            triggerHeaderHide();
+                        }}
+                    >
+                        CYPHER
+                    </a>
 
                 </nav>
             </div>
@@ -248,7 +257,12 @@ const Header = ({
                 ) : null}
             </div>
             <div className="tw-flex tw-items-center tw-gap-4 lg:tw-hidden mobile-only">
+                <nav className="mobile-feature-links" aria-label="Featured projects">
+                    <a className="header-links header-britania-link" href="/Project-Britania.html">
+                        CYPHER
+                    </a>
 
+                </nav>
                 {showBookNow ? (
                     <div className="header-cta-stack">
                         <a

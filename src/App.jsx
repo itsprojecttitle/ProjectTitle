@@ -188,7 +188,7 @@ const App = () => {
                         News
                     </a>
 
-
+                    <a className="bm-menu-item bm-menu-item--featured" href="/Project-Britania.html">CYPHER</a>
 
                         <a className="bm-menu-item" href="/Contact.html">
                             Contact us

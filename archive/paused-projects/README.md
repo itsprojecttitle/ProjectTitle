@@ -1,5 +1,5 @@
-# Paused project pages
+# Paused project: Mockumentary
 
-Archived on 23 December 2026 at the owner’s request. Not included in the production build.
+Archived on 23 December 2026. Not included in the production build.
 
-To restore: move Mockumentary.html and Project-Britania.html to the repo root, move mockumentary-encrypted.bin to public/, restore the corresponding Vite input entries and desired navigation buttons. The React page implementations and original assets are preserved.
+To restore, move Mockumentary.html to the repo root, move mockumentary-encrypted.bin to public/, and restore the Vite entry and navigation links.

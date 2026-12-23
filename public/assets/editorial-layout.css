@@ -1,3 +1,4 @@
+@import url("/assets/pt-social.css");
 /* Shared ProjectTitle mobile chrome: full viewport, safe insets and sticky navigation. */
 html { background: #0a0a0b; }
 body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }

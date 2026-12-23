@@ -5,9 +5,11 @@ import path from "path";
 export default defineConfig({
     plugins: [react()],
     resolve: {
-        alias: {
-            "@": path.resolve(__dirname, "./src"),
-        },
+        alias: [
+            { find: /^\.\/components\/Header(?:\.jsx)?$/, replacement: path.resolve(__dirname, "./src/components/UnifiedHeader.jsx") },
+            { find: /^\.\/components\/Footer(?:\.jsx)?$/, replacement: path.resolve(__dirname, "./src/components/UnifiedFooter.jsx") },
+            { find: "@", replacement: path.resolve(__dirname, "./src") },
+        ],
     },
     build: {
         rollupOptions: {

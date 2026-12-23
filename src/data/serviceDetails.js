@@ -418,7 +418,7 @@ const setSimplybookLinks = (service, links) => {
     if (!service?.tiers) return;
     service.tiers.forEach((tier) => {
         const link = links[tier.title];
-        if (link) tier.simplybookLink = link;
+        if (link) tier.simplybookLink = "/BookNow.html#enquiry";
     });
 };
 

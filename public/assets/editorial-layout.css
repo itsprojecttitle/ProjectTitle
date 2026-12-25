@@ -61,3 +61,14 @@ body[data-section]:not([data-section="front"]):not([data-section="page2"]) .nav 
  .pt-footer nav a {font-size:12px}
  .pt-footer h2{font-size:10px!important}
 }
+
+/* Keep the original ProjectTitle artwork at a readable scale. */
+body > header.topbar .mast .logo{flex:0 1 460px;min-width:0}
+body > header.topbar .mast .logo .wordmark{width:100%;max-width:460px;height:auto;max-height:none;margin:0}
+body > header.topbar .mast .mast-signoff{flex-shrink:0}
+.pt-footer .pt-footer-wordmark{width:min(300px,100%);max-width:none}
+@media(max-width:800px){
+ body > header.topbar .mast .logo{flex-basis:300px}
+ body > header.topbar .mast .logo .wordmark{max-width:300px}
+ .pt-footer .pt-footer-wordmark{width:min(260px,100%)}
+}

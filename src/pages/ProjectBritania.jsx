@@ -6,19 +6,21 @@ const ProjectBritania = () => {
         <section className="cypher-page">
             <div className="cypher-inner">
                 <header className="cypher-heading">
-                    <p className="cypher-eyebrow">ProjectTitle presents</p>
-                    <h1>British Underground Cypher 2026</h1>
+                    <p className="cypher-eyebrow cypher-feature-label"><span>PROJECTTITLE ORIGINAL</span> · UK UNDERGROUND</p>
+                    <h1>British Underground Cypher 2026<span aria-hidden="true">.</span></h1><p className="cypher-subtitle">Seven emerging artists. One original production.</p>
                 </header>
 
-                <div className="cypher-feature-video">
+                <div className="cypher-feature-video" id="watch">
                     <iframe
                         src="https://www.youtube-nocookie.com/embed/Qkn_FJuPQrw?rel=0"
                         title="ProjectTitle CYPHER — full video"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                         referrerPolicy="strict-origin-when-cross-origin"
                         allowFullScreen
                     />
                 </div>
+
+                <div className="cypher-watch-actions"><span>FULL CYPHER · PROJECTTITLE</span><a href="https://www.youtube.com/watch?v=Qkn_FJuPQrw" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div>
 
                 <section className="cypher-credits" aria-label="Project credits">
                     <div className="cypher-credit-block cypher-credit-lineup">

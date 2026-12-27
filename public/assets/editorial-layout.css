@@ -72,3 +72,14 @@ body > header.topbar .mast .mast-signoff{flex-shrink:0}
  body > header.topbar .mast .logo .wordmark{max-width:300px}
  .pt-footer .pt-footer-wordmark{width:min(260px,100%)}
 }
+
+/* Licensed editorial photography and original fact panels: 27 December updates only. */
+.pt-article-visual{margin:0 0 24px;border:1px solid #d3d3d3;background:#161618}
+.article-body .pt-article-visual .pt-article-image{display:block;width:100%;height:auto;max-height:min(560px,72vh);object-fit:contain;background:#161618}
+.pt-article-visual figcaption{padding:10px 12px;background:#efeeeb;color:#353535;font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+.pt-article-visual figcaption a{color:#a60d17;text-decoration:underline;text-underline-offset:2px}
+.pt-story-media{display:block;margin:0 0 12px;background:#161618;overflow:hidden;min-width:0}
+.pt-story-media .pt-story-thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#161618}
+.pt-story-media small,.pt-story-media figcaption{display:block;background:#161618;color:#ddd;font-size:10px;line-height:1.35;padding:6px 8px;overflow-wrap:anywhere}
+.pt-story-media figcaption a{color:#fff!important;font-size:inherit!important;font-weight:normal;text-decoration:underline}
+@media(max-width:540px){.article-body .pt-article-visual .pt-article-image{max-height:65vh}.pt-article-visual figcaption{font-size:11px}}

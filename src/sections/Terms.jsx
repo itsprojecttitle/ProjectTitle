@@ -102,6 +102,20 @@ const TermsSection = () => {
                     ))}
                 </div>
                 <div className="terms-about">
+                    <h2 className="terms-about-title">Website analytics</h2>
+                    <p className="terms-about-copy">
+                        ProjectTitle uses Cloudflare Web Analytics to understand page views,
+                        referring sites and website performance in aggregate. Cloudflare Web
+                        Analytics does not use tracking cookies or fingerprint visitors. You can
+                        opt out in this browser; only that preference is stored locally.
+                    </p>
+                    <p className="terms-about-copy">
+                        <a href="/Terms.html?pt_analytics=off">Opt out of analytics</a>{" · "}
+                        <a href="/Terms.html?pt_analytics=on">Turn analytics back on</a>{" · "}
+                        <a href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noopener noreferrer">About Cloudflare Web Analytics</a>
+                    </p>
+                </div>
+                <div className="terms-about">
                     <h2 className="terms-about-title">About Us</h2>
                     <p className="terms-about-copy">
                         We’re a British media platform built for the underground.

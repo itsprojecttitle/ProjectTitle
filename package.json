@@ -5,11 +5,12 @@
     "main": "index.js",
     "scripts": {
         "dev": "vite",
-        "build": "vite build",
+        "build": "vite build && node scripts/inject-web-analytics.mjs",
         "preview": "vite preview",
         "update:instagram-event": "node scripts/update-instagram-event.mjs",
         "start:tailwind": "cross-env NODE_ENV=development tailwindcss --postcss -i css/tailwind.css -o tailwind-runtime.css -w",
         "build:tailwind": "cross-env NODE_ENV=production tailwindcss --postcss -i css/tailwind.css -o tailwind-build.css --minify",
+        "test:analytics": "node scripts/test-web-analytics.mjs",
         "test": "echo \"Error: no test specified\" && exit 1"
     },
     "keywords": [

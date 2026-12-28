@@ -59,4 +59,29 @@
 <section class="section"><h2>Capture plan · Sony FX3</h2><div class="grid"><div class="card"><h3>Core settings</h3><p>4K capture. Use 24 fps for the main performance and 60 fps for selected slow-motion inserts. Set shutter near 1/50 at 24 fps and 1/125 at 60 fps.</p></div><div class="card"><h3>Coverage that edits</h3><p>Record one uninterrupted full-song master, then repeat key sections and movements in each location. Keep the framing, screen direction, and actions consistent where we want to cut between places. Those matching takes, portrait frames, and recurring blur shots will be woven together into one seamless final video.</p></div><div class="card"><h3>Focus and exposure</h3><p>Use reliable face/eye autofocus for moving performance, check focus before each take, and keep white balance consistent across setups. Avoid changing exposure mid-take.</p></div></div></section>
 <section class="section"><h2>Practical setup notes</h2><div class="note"><b>On the day:</b> Start with the low-angle wide shot, then capture the still mid-shot performances while the setup is in place. Repeat the core performance setup at each location, then move on to London B-roll, close-ups, the group sequence, and camcorder inserts. We’ll confirm locations and stylist support with you beforehand.</div></section>
 <footer class="footer"><span>Prepared as a client-facing visual direction and production shot list</span><span>FAULT · “DLC Star” · Curated by ProjectTitle</span></footer>
-</main></body></html>
+</main><!-- ProjectTitle Cloudflare Web Analytics -->
+<script>
+(function () {
+    // Avoid counting local development and non-production preview hosts.
+    if (!['projecttitle.co.uk','www.projecttitle.co.uk'].includes(location.hostname)) return;
+    const preference = new URLSearchParams(location.search).get('pt_analytics');
+    const key = 'pt_analytics_opt_out';
+    let optedOut = preference === 'off';
+    try {
+        if (preference === 'off') localStorage.setItem(key, '1');
+        if (preference === 'on') localStorage.removeItem(key);
+        optedOut = optedOut || localStorage.getItem(key) === '1';
+    } catch (_) { /* Explicit opt-out still works on this page without storage. */ }
+    if (optedOut) return;
+    if (document.querySelector('script[data-pt-cloudflare-beacon]')) return;
+    const beacon = document.createElement('script');
+    beacon.type = 'module';
+    // Cloudflare documents the query-token form for dynamically loaded tags.
+    beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js?token=88ac82be6a584e0b8ac850a793b33b43';
+    beacon.setAttribute('data-cf-beacon', JSON.stringify({ token: '88ac82be6a584e0b8ac850a793b33b43' }));
+    beacon.setAttribute('data-pt-cloudflare-beacon', '');
+    document.body.appendChild(beacon);
+})();
+</script>
+<!-- End ProjectTitle Cloudflare Web Analytics -->
+</body></html>

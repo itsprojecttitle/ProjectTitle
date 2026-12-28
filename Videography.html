@@ -56,5 +56,30 @@
     
     
 
+<!-- ProjectTitle Cloudflare Web Analytics -->
+<script>
+(function () {
+    // Avoid counting local development and non-production preview hosts.
+    if (!['projecttitle.co.uk','www.projecttitle.co.uk'].includes(location.hostname)) return;
+    const preference = new URLSearchParams(location.search).get('pt_analytics');
+    const key = 'pt_analytics_opt_out';
+    let optedOut = preference === 'off';
+    try {
+        if (preference === 'off') localStorage.setItem(key, '1');
+        if (preference === 'on') localStorage.removeItem(key);
+        optedOut = optedOut || localStorage.getItem(key) === '1';
+    } catch (_) { /* Explicit opt-out still works on this page without storage. */ }
+    if (optedOut) return;
+    if (document.querySelector('script[data-pt-cloudflare-beacon]')) return;
+    const beacon = document.createElement('script');
+    beacon.type = 'module';
+    // Cloudflare documents the query-token form for dynamically loaded tags.
+    beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js?token=88ac82be6a584e0b8ac850a793b33b43';
+    beacon.setAttribute('data-cf-beacon', JSON.stringify({ token: '88ac82be6a584e0b8ac850a793b33b43' }));
+    beacon.setAttribute('data-pt-cloudflare-beacon', '');
+    document.body.appendChild(beacon);
+})();
+</script>
+<!-- End ProjectTitle Cloudflare Web Analytics -->
 </body>
 </html>
